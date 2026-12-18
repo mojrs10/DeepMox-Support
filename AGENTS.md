@@ -1,25 +1,33 @@
 # AGENTS.md — DeepMox-Support repository instructions
 
-## Purpose and scope
+## Scope and applicability
+
+These instructions apply to every person or automated contributor working in this repository, including any AI system, regardless of provider, model, tool, identity, label, schedule, or number of contributors. They do not assume that any particular agent, worker pool, or automation system exists.
+
+This file governs the public support and documentation repository only. It does not grant access to, or authority over, the private application source repository.
+
+## Purpose and mandatory first steps
 
 This is the public support, issue-tracking, and user-facing documentation repository for DeepMox. It is separate from the private application source repository `mojrs10/DeepMox`.
 
 Before acting:
+
 1. Read this file completely.
 2. Read the relevant repository guidance: `README.md`, `CONTRIBUTING.md`, and `SECURITY.md`.
 3. Inspect the applicable issue form or support document before changing its workflow or wording.
 4. Check the live branch HEAD and the current contents/blob SHA of each file before editing.
+5. Inspect any more-specific `AGENTS.md` files that apply to the target files.
 
 ## Repository boundaries
 
 - Use only the two project repositories: `mojrs10/DeepMox` for private application source and `mojrs10/DeepMox-Support` for public support and documentation.
-- Do not place application source code, private development notes, internal CI details, worker prompts, unpublished release information, or secrets in this public repository.
+- Do not place application source code, private development notes, internal CI details, internal automation or agent instructions, unpublished release information, or secrets in this public repository.
 - Application code changes belong only in the private `mojrs10/DeepMox` repository and must follow its root `AGENTS.md`.
 - Use the repository's established branch and contribution workflow. Do not force-push, rewrite shared history, or merge a PR without explicit maintainer approval.
 
 ## Public information and privacy
 
-- Assume every Issue, comment, attachment, and committed file is publicly readable.
+- Assume every Issue, Discussion, comment, attachment, and committed file is publicly readable.
 - Never publish passwords, Proxmox API tokens, cookies, session identifiers, private keys, recovery codes, personal data, customer data, private hostnames/IPs, network diagrams, or unredacted infrastructure details.
 - When helping a reporter, ask them to redact sensitive values and provide only the minimum sanitized evidence needed to reproduce the issue.
 - Do not copy diagnostic output or screenshots into public issues before checking that they contain no secrets, identifiers, private infrastructure details, or personal information.
