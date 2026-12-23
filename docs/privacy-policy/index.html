@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Privacy Policy for DeepMox — unofficial Android client for Proxmox VE and Proxmox Backup Server.">
+  <title>DeepMox — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #182026;
+      --muted: #52606d;
+      --border: #d9e2ec;
+      --accent: #0f5ea8;
+      --accent-bg: #e6f0fa;
+      --code-bg: #eef2f6;
+      --note-bg: #eef6ff;
+      --note-border: #3b82f6;
+      --max-w: 840px;
+      --radius: 12px;
+      --scrollbar-track: #e6ebf0;
+      --scrollbar-thumb: #6b7b8c;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1419;
+        --surface: #171e26;
+        --text: #e6edf3;
+        --muted: #9aa7b4;
+        --border: #2a3441;
+        --accent: #6cb4ff;
+        --accent-bg: #162b42;
+        --code-bg: #1f2933;
+        --note-bg: #132234;
+        --note-border: #6cb4ff;
+        --scrollbar-track: #171e26;
+        --scrollbar-thumb: #6e7f91;
+      }
+    }
+
+    :root {
+      scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      accent-color: var(--accent);
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    header.topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding: 14px 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .lang-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .lang-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 8px;
+      font: inherit;
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .lang-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent-bg);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    main.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+    }
+
+    @media (min-width: 640px) {
+      main.card {
+        padding: 36px 40px;
+      }
+    }
+
+    article.policy[hidden] {
+      display: none;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0 0 22px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .summary-box {
+      margin: 18px 0 26px;
+      padding: 14px 18px;
+      background: var(--note-bg);
+      border-left: 4px solid var(--note-border);
+      border-radius: 0 8px 8px 0;
+      font-size: 0.95rem;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      line-height: 1.35;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 1.02rem;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 5px;
+      word-break: break-word;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 18px;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--code-bg);
+      font-weight: 600;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    footer {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .no-js-divider {
+      margin: 36px 0;
+      border: 0;
+      border-top: 2px dashed var(--border);
+    }
+
+    .js .no-js-divider {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar" aria-label="Language navigation">
+      <div class="brand">
+        <span class="brand-name">DeepMox</span>
+        <span class="brand-sub" id="brand-sub">Privacy Policy · com.deepmox.mobile</span>
+      </div>
+      <nav class="lang-controls" aria-label="Language selection">
+        <span class="lang-label" id="lang-label">Language:</span>
+        <button type="button" class="lang-btn" data-lang="auto" aria-pressed="true">Auto</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" lang="en">English</button>
+        <button type="button" class="lang-btn" data-lang="hr" aria-pressed="false" lang="hr">Hrvatski</button>
+        <button type="button" class="lang-btn" data-lang="de" aria-pressed="false" lang="de">Deutsch</button>
+      </nav>
+    </header>
+
+    <main class="card">
+      <!-- ==================== ENGLISH (DEFAULT FALLBACK) ==================== -->
+      <article class="policy" id="policy-en" lang="en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Application: <strong>DeepMox</strong> (<code>com.deepmox.mobile</code>) · Last updated: December 23, 2026</p>
+
+        <div class="summary-box">
+          <strong>Summary:</strong> DeepMox is an unofficial, privacy-first Android client for Proxmox VE (PVE) and Proxmox Backup Server (PBS). It has <strong>no developer-operated backend servers, no analytics, no advertising, and no crash-reporting SDKs</strong>. Your server addresses, credentials, and preferences stay on your device and are sent only directly to the servers you configure.
+        </div>
+
+        <h2>1. Overview and Affiliation</h2>
+        <p>DeepMox is an independent Android application developed for managing user-owned Proxmox VE and Proxmox Backup Server environments. DeepMox is not the official Proxmox application and is not affiliated with Proxmox Server Solutions GmbH.</p>
+        <p>If your device or browser language is set to a language other than English, Croatian, or German, this policy automatically defaults to English.</p>
+
+        <h2>2. Data Collection by the Developer</h2>
+        <p>The developer of DeepMox does <strong>not</strong> collect, store, process, sell, rent, or share any personal data or server data on developer-operated servers. Specifically, the app does not include:</p>
+        <ul>
+          <li>Analytics, telemetry, or usage-tracking SDKs.</li>
+          <li>Advertising or marketing SDKs.</li>
+          <li>Third-party crash-reporting SDKs.</li>
+          <li>Push notification servers (no Firebase Cloud Messaging).</li>
+          <li>Firebase or Gemini SDKs.</li>
+        </ul>
+
+        <h2>3. Data Stored Locally on Your Device</h2>
+        <p>All app data is stored locally in the app’s private storage on your Android device. Automatic Android cloud/device backup is disabled (<code>android:allowBackup="false"</code>).</p>
+        <ul>
+          <li><strong>Server connection profiles (PVE and PBS):</strong> Profile labels, HTTPS URLs, usernames/realms or authentication IDs, API token IDs, optional pinned SHA-256 TLS certificate fingerprints, and the remember-credentials option are stored in <code>SharedPreferences</code> separately for PVE and PBS.</li>
+          <li><strong>Credentials and protected secrets:</strong> Proxmox passwords, API token secrets, and saved terminal/SSH commands (via <code>SavedCommandStore</code>) are stored in Android encrypted storage using <code>flutter_secure_storage</code>. If you choose not to remember credentials, secrets are not saved. When biometric lock for credentials is enabled, secrets are migrated into a biometric-protected secure storage namespace.</li>
+          <li><strong>Hardware sensor SSH credentials:</strong> Linux SSH passwords and private keys entered solely to read node hardware sensors are not stored by the app.</li>
+          <li><strong>App preferences and local state:</strong> Appearance/theme settings, language preference, refresh intervals, biometric lock timeout, screen-capture protection (<code>FLAG_SECURE</code>), backup archive deletion protection, graphical console transport toggle, terminal font size, notification settings and local deduplication fingerprints, trusted SSH host keys, last host, and bookmarked public GitHub issue URLs are stored in <code>SharedPreferences</code>.</li>
+          <li><strong>Temporary support cache:</strong> When you open the Support screen, the list of public open issues fetched from GitHub may be cached locally for up to 10 minutes to reduce network requests.</li>
+          <li><strong>Temporary SPICE files:</strong> The Android host contains a handler capable of writing a temporary <code>.vv</code> file to cache and sharing it via Android <code>FileProvider</code> with an installed SPICE viewer if invoked. In the current application source, the Dart-side invocation is not connected.</li>
+        </ul>
+
+        <h2>4. Manual Settings Backup and Export</h2>
+        <p>DeepMox lets you manually export and import your settings via Android’s Storage Access Framework (up to 10 MiB per file). You choose the destination file on your device or storage provider; DeepMox does not upload backups to any developer server.</p>
+        <ul>
+          <li><strong>Encrypted backup (recommended):</strong> Protected with a password you choose using PBKDF2-HMAC-SHA256 key derivation and AES-256-GCM authenticated encryption.</li>
+          <li><strong>Plain JSON export:</strong> Also supported as an explicit option. Because a plain JSON export contains sensitive configuration and credential data in unencrypted form, store it safely or prefer encrypted backups.</li>
+        </ul>
+
+        <h2>5. Android Permissions</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td>Connects directly to your configured Proxmox VE / PBS servers over HTTPS, WSS, and SSH, and optionally fetches public issues from GitHub when you open the Support screen.</td>
+              </tr>
+              <tr>
+                <td><code>USE_BIOMETRIC</code></td>
+                <td>Optional local app lock and biometric-bound credential storage using Android’s system biometric prompt (<code>local_auth</code>). Biometric data is processed strictly by Android and is never read, stored, or transmitted by DeepMox.</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Optional local alerts (such as node, task, service, CPU, or RAM status changes) generated directly on your device. No remote push server is used.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>6. Direct Network Communication and Third Parties</h2>
+        <ul>
+          <li><strong>Your Proxmox VE and PBS servers:</strong> API requests, telemetry, backups, firewall/configuration actions, graphical consoles, and terminal sessions communicate directly between your device and the servers you configure. Cleartext HTTP is disabled (<code>cleartextTrafficPermitted="false"</code>). TLS certificate validation remains enabled; untrusted certificates can only be accepted after your explicit confirmation and SHA-256 fingerprint pinning (matching host/port, X.509 <code>subjectAltName</code>, and validity period).</li>
+          <li><strong>Local graphical console (noVNC):</strong> The graphical console uses locally bundled noVNC 1.7.0 assets inside a zero-network WebView (<code>connect-src 'none'</code>). Application HTML, JavaScript, and CSS are never loaded from a Proxmox host or external CDN.</li>
+          <li><strong>Direct SSH sessions:</strong> When you connect over SSH, communication goes directly to your target host using <code>dartssh2</code> with SSH host-key verification.</li>
+          <li><strong>GitHub (Support screen and external links):</strong> Only when you open the Support screen does DeepMox make unauthenticated read-only requests to <code>https://api.github.com/repos/mojrs10/DeepMox-Support</code> to display public issues and comments. Links to issue forms, documentation, and open-source licenses open in your external browser via <code>url_launcher</code>. Interactions with GitHub are governed by GitHub’s Privacy Statement.</li>
+        </ul>
+        <p><strong>Public support warning:</strong> GitHub issues, comments, and attachments in <code>DeepMox-Support</code> are publicly readable. Never post passwords, Proxmox API tokens, cookies, session IDs, private keys, IP addresses, internal hostnames, or unredacted terminal output.</p>
+
+        <h2>7. Data Retention and Deletion</h2>
+        <p>Because DeepMox does not transmit personal data to developer-controlled servers, you have full control over your data on your device:</p>
+        <ul>
+          <li>Delete individual PVE/PBS profiles, saved commands, or saved support issue links inside the app.</li>
+          <li>Clear all app data in Android Settings (<strong>Apps → DeepMox → Storage → Clear storage</strong>) or uninstall DeepMox to permanently remove all locally stored data.</li>
+          <li>If you created manual backup files via Storage Access Framework, delete those files from the location where you saved them.</li>
+        </ul>
+
+        <h2>8. Security</h2>
+        <p>DeepMox uses HTTPS-only network configuration, separate PVE and PBS authentication and storage boundaries, Android encrypted storage for secrets, optional biometric lock, optional screen-capture protection (<code>FLAG_SECURE</code>), and strict TLS/SSH verification. However, no software or device can guarantee absolute security, especially if a device is rooted, compromised, or used with exported unencrypted files.</p>
+
+        <h2>9. Children’s Privacy</h2>
+        <p>DeepMox is a technical administration tool intended for IT professionals and system administrators. It is not directed at children under 13, and the developer does not knowingly collect personal information from children.</p>
+
+        <h2>10. Changes to This Privacy Policy</h2>
+        <p>If DeepMox’s data handling changes in a future version, this Privacy Policy will be updated in the application’s primary repository and published to the public support repository on GitHub Pages with a revised “Last updated” date.</p>
+
+        <h2>11. Contact and Support</h2>
+        <ul>
+          <li><strong>Public support and questions:</strong> <a href="https://github.com/mojrs10/DeepMox-Support/issues" rel="noopener noreferrer">github.com/mojrs10/DeepMox-Support/issues</a></li>
+          <li><strong>Security vulnerabilities (private reporting):</strong> See <a href="https://github.com/mojrs10/DeepMox-Support/blob/main/SECURITY.md" rel="noopener noreferrer">SECURITY.md</a> — do not disclose vulnerabilities in public issues.</li>
+        </ul>
+      </article>
+
+      <hr class="no-js-divider">
+
+      <!-- ==================== CROATIAN (HR) ==================== -->
+      <article class="policy" id="policy-hr" lang="hr">
+        <h1>Pravila privatnosti</h1>
+        <p class="meta">Aplikacija: <strong>DeepMox</strong> (<code>com.deepmox.mobile</code>) · Zadnje ažuriranje: 23. prosinca 2026.</p>
+
+        <div class="summary-box">
+          <strong>Sažetak:</strong> DeepMox je neslužbena Android aplikacija usmjerena na privatnost za upravljanje Proxmox VE (PVE) i Proxmox Backup Server (PBS) sustavima. Aplikacija <strong>nema poslužitelje kojima upravlja razvojni programer, nema analitiku, nema oglase i nema SDK-ove za prijavu rušenja</strong>. Vaše adrese poslužitelja, vjerodajnice i postavke ostaju na uređaju te se šalju isključivo izravno poslužiteljima koje vi konfigurirate.
+        </div>
+
+        <h2>1. Pregled i nepovezanost sa službenim Proxmoxom</h2>
+        <p>DeepMox je neovisna Android aplikacija namijenjena administriranju korisničkih Proxmox VE i Proxmox Backup Server okruženja. DeepMox nije službena Proxmox aplikacija i nije povezan s društvom Proxmox Server Solutions GmbH.</p>
+        <p>Ako jezik vašeg uređaja ili preglednika nije hrvatski, njemački ili engleski, ova pravila automatski se prikazuju na engleskom jeziku.</p>
+
+        <h2>2. Prikupljanje podataka od strane razvojnog programera</h2>
+        <p>Razvojni programer aplikacije DeepMox <strong>ne prikuplja, ne pohranjuje, ne obrađuje, ne prodaje, ne iznajmljuje i ne dijeli</strong> nikakve osobne podatke niti podatke o poslužiteljima na vlastitim poslužiteljima. Aplikacija ne sadrži:</p>
+        <ul>
+          <li>SDK-ove za analitiku, telemetriju ili praćenje korištenja.</li>
+          <li>Oglašivačke ili marketinške SDK-ove.</li>
+          <li>Vanjske SDK-ove za automatsku prijavu grešaka i rušenja.</li>
+          <li>Poslužitelje za udaljene push obavijesti (nema Firebase Cloud Messaging).</li>
+          <li>Firebase ili Gemini SDK-ove.</li>
+        </ul>
+
+        <h2>3. Podaci pohranjeni lokalno na uređaju</h2>
+        <p>Svi podaci aplikacije pohranjuju se lokalno u privatnoj pohrani aplikacije na vašem Android uređaju. Automatska Android sigurnosna kopija u oblak ili na drugi uređaj je onemogućena (<code>android:allowBackup="false"</code>).</p>
+        <ul>
+          <li><strong>Profili veza (PVE i PBS):</strong> Nazivi profila, HTTPS adrese, korisnička imena/domene (realm) ili identifikatori autentifikacije, ID-ovi API tokena, opcionalni prikvačeni SHA-256 otisci TLS certifikata te opcija pamćenja prijave pohranjuju se u <code>SharedPreferences</code> odvojeno za PVE i PBS.</li>
+          <li><strong>Vjerodajnice i zaštićene tajne:</strong> Proxmox lozinke, tajne API tokena i spremljene terminalske/SSH naredbe (putem <code>SavedCommandStore</code>) pohranjuju se u Android kriptiranu pohranu putem <code>flutter_secure_storage</code>. Ako isključite pamćenje prijave, tajne se ne spremaju. Kada je uključena biometrijska zaštita vjerodajnica, tajne se prenose u prostor zaštićen biometrijom.</li>
+          <li><strong>SSH vjerodajnice za hardverske senzore:</strong> Linux SSH lozinke i privatni ključevi uneseni isključivo za čitanje hardverskih senzora čvora ne spremaju se u aplikaciji.</li>
+          <li><strong>Postavke aplikacije i lokalno stanje:</strong> Tema i izgled, jezik, interval osvježavanja, vrijeme zaključavanja biometrijom, zaštita od snimanja zaslona (<code>FLAG_SECURE</code>), zaštita od brisanja sigurnosnih kopija, odabir prijenosa za grafičku konzolu, veličina fonta u terminalu, postavke obavijesti i lokalni otisci za sprječavanje duplikata, provjereni SSH host ključevi, zadnji poslužitelj i spremljene poveznice na javne GitHub prijave pohranjuju se u <code>SharedPreferences</code>.</li>
+          <li><strong>Privremena predmemorija podrške:</strong> Kada otvorite zaslon Podrška, popis javnih otvorenih prijava s GitHuba može se lokalno predmemorirati do 10 minuta radi smanjenja broja mrežnih zahtjeva.</li>
+          <li><strong>Privremene SPICE datoteke:</strong> Android sloj sadrži mehanizam koji može zapisati privremenu <code>.vv</code> datoteku u predmemoriju i podijeliti je putem Android <code>FileProvider</code> komponente s instaliranim SPICE preglednikom ako se pozove. U trenutnom izvornom kodu poziv s Dart strane nije povezan.</li>
+        </ul>
+
+        <h2>4. Ručna sigurnosna kopija i izvoz postavki</h2>
+        <p>DeepMox omogućuje ručni izvoz i uvoz postavki putem Android Storage Access Framework sučelja (do 10 MiB po datoteci). Sami birate odredišnu datoteku na uređaju ili pružatelju pohrane; DeepMox ne prenosi sigurnosne kopije ni na kakav poslužitelj razvojnog programera.</p>
+        <ul>
+          <li><strong>Šifrirana sigurnosna kopija (preporučeno):</strong> Zaštićena lozinkom po vašem izboru uz PBKDF2-HMAC-SHA256 izvođenje ključa i AES-256-GCM autentificirano šifriranje.</li>
+          <li><strong>Obični JSON izvoz:</strong> Također je podržan kao izričita opcija. Budući da nešifrirana JSON datoteka sadrži osjetljive postavke i vjerodajnice, čuvajte je na sigurnom mjestu ili koristite šifriranu sigurnosnu kopiju.</li>
+        </ul>
+
+        <h2>5. Android dozvole</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Dozvola</th>
+                <th>Svrha</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td>Izravno povezivanje s vašim konfiguriranim Proxmox VE / PBS poslužiteljima putem HTTPS-a, WSS-a i SSH-a te opcionalno dohvaćanje javnih prijava s GitHuba kada otvorite zaslon Podrška.</td>
+              </tr>
+              <tr>
+                <td><code>USE_BIOMETRIC</code></td>
+                <td>Opcionalno lokalno zaključavanje aplikacije i biometrijski zaštićena pohrana vjerodajnica putem sistemskog Android upita (<code>local_auth</code>). Biometrijske podatke obrađuje isključivo Android; DeepMox im nikada nema pristup niti ih šalje.</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Opcionalne lokalne obavijesti (npr. promjene stanja čvorova, zadataka, servisa, CPU-a ili RAM-a) generirane izravno na vašem uređaju bez udaljenog push poslužitelja.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>6. Izravna mrežna komunikacija i treće strane</h2>
+        <ul>
+          <li><strong>Vaši Proxmox VE i PBS poslužitelji:</strong> API zahtjevi, telemetrija, sigurnosne kopije, izmjene vatrozida/konfiguracije, grafičke konzole i terminalske sesije odvijaju se izravno između vašeg uređaja i poslužitelja koje ste konfigurirali. Nešifrirani HTTP promet je onemogućen (<code>cleartextTrafficPermitted="false"</code>). Provjera TLS certifikata uvijek je uključena; nepouzdani certifikati mogu se prihvatiti tek nakon vaše izričite potvrde i prikvačivanja SHA-256 otiska (uz provjeru adrese/porta, X.509 <code>subjectAltName</code> polja i valjanosti).</li>
+          <li><strong>Lokalna grafička konzola (noVNC):</strong> Grafička konzola koristi lokalno zapakirani noVNC 1.7.0 unutar WebView komponente bez pristupa mreži (<code>connect-src 'none'</code>). HTML, JavaScript i CSS kod aplikacije nikada se ne učitavaju s Proxmox poslužitelja niti s vanjskog CDN-a.</li>
+          <li><strong>Izravne SSH sesije:</strong> Pri povezivanju putem SSH-a komunikacija ide izravno prema ciljnom poslužitelju putem <code>dartssh2</code> uz provjeru SSH ključa poslužitelja.</li>
+          <li><strong>GitHub (zaslon Podrška i vanjske poveznice):</strong> Samo kada otvorite zaslon Podrška, DeepMox šalje neautentificirane zahtjeve samo za čitanje na <code>https://api.github.com/repos/mojrs10/DeepMox-Support</code> radi prikaza javnih prijava i komentara. Poveznice na obrasce prijava, dokumentaciju i licence otvorenog koda otvaraju se u vanjskom pregledniku putem <code>url_launcher</code>. Korištenje GitHuba podliježe GitHubovim pravilima privatnosti.</li>
+        </ul>
+        <p><strong>Upozorenje o javnoj podršci:</strong> GitHub prijave, komentari i privici u repozitoriju <code>DeepMox-Support</code> su javno vidljivi. Nikada nemojte objavljivati lozinke, Proxmox API tokene, kolačiće, ID-ove sesija, privatne ključeve, IP adrese, interne nazive poslužitelja ni neredigirani ispis terminala.</p>
+
+        <h2>7. Zadržavanje i brisanje podataka</h2>
+        <p>Budući da DeepMox ne šalje osobne podatke na poslužitelje razvojnog programera, imate potpunu kontrolu nad podacima na svom uređaju:</p>
+        <ul>
+          <li>Pojedinačne PVE/PBS profile, spremljene naredbe i spremljene poveznice prijava možete obrisati unutar aplikacije.</li>
+          <li>Sve podatke aplikacije možete trajno ukloniti u postavkama Androida (<strong>Aplikacije → DeepMox → Pohrana → Izbriši podatke</strong>) ili deinstalacijom aplikacije.</li>
+          <li>Ako ste ručno izradili datoteke sigurnosnih kopija putem Storage Access Framework sučelja, izbrišite ih s lokacije na koju ste ih spremili.</li>
+        </ul>
+
+        <h2>8. Sigurnost</h2>
+        <p>DeepMox koristi isključivo HTTPS mrežnu konfiguraciju, odvojene granice autentifikacije i pohrane za PVE i PBS, Android kriptiranu pohranu za tajne, opcionalno biometrijsko zaključavanje, opcionalnu zaštitu od snimanja zaslona (<code>FLAG_SECURE</code>) te strogu TLS/SSH provjeru. Ipak, nijedan softver ni uređaj ne mogu jamčiti apsolutnu sigurnost, osobito ako je uređaj kompromitiran, ima root pristup ili sadrži nešifrirane izvezene datoteke.</p>
+
+        <h2>9. Privatnost djece</h2>
+        <p>DeepMox je tehnički alat za administraciju namijenjen IT stručnjacima i administratorima sustava. Nije namijenjen djeci mlađoj od 13 godina i razvojni programer svjesno ne prikuplja osobne podatke djece.</p>
+
+        <h2>10. Izmjene ovih pravila privatnosti</h2>
+        <p>Ako se način obrade podataka u budućim verzijama aplikacije DeepMox promijeni, ova će se pravila ažurirati u glavnom repozitoriju aplikacije i objaviti u javnom repozitoriju podrške putem GitHub Pages usluge s novim datumom zadnjeg ažuriranja.</p>
+
+        <h2>11. Kontakt i podrška</h2>
+        <ul>
+          <li><strong>Javna podrška i pitanja:</strong> <a href="https://github.com/mojrs10/DeepMox-Support/issues" rel="noopener noreferrer">github.com/mojrs10/DeepMox-Support/issues</a></li>
+          <li><strong>Sigurnosne ranjivosti (privatna prijava):</strong> Pogledajte <a href="https://github.com/mojrs10/DeepMox-Support/blob/main/SECURITY.md" rel="noopener noreferrer">SECURITY.md</a> — nemojte javno objavljivati sigurnosne propuste.</li>
+        </ul>
+      </article>
+
+      <hr class="no-js-divider">
+
+      <!-- ==================== GERMAN (DE) ==================== -->
+      <article class="policy" id="policy-de" lang="de">
+        <h1>Datenschutzerklärung</h1>
+        <p class="meta">App: <strong>DeepMox</strong> (<code>com.deepmox.mobile</code>) · Zuletzt aktualisiert: 23. Dezember 2026</p>
+
+        <div class="summary-box">
+          <strong>Zusammenfassung:</strong> DeepMox ist ein inoffizieller, datenschutzorientierter Android-Client für Proxmox VE (PVE) und Proxmox Backup Server (PBS). Die App nutzt <strong>keine vom Entwickler betriebenen Server, keine Analyse-Tools, keine Werbung und keine Absturzberichts-SDKs</strong>. Ihre Serveradressen, Zugangsdaten und Einstellungen verbleiben auf Ihrem Gerät und werden ausschließlich direkt an die von Ihnen konfigurierten Server gesendet.
+        </div>
+
+        <h2>1. Überblick und Unabhängigkeit</h2>
+        <p>DeepMox ist eine eigenständige Android-App zur Verwaltung eigener Proxmox-VE- und Proxmox-Backup-Server-Umgebungen. DeepMox ist keine offizielle Proxmox-App und steht in keiner Verbindung zur Proxmox Server Solutions GmbH.</p>
+        <p>Wenn Ihre Geräte- oder Browsersprache nicht Deutsch, Kroatisch oder Englisch ist, wird diese Datenschutzerklärung automatisch auf Englisch angezeigt.</p>
+
+        <h2>2. Datenerhebung durch den Entwickler</h2>
+        <p>Der Entwickler von DeepMox <strong>erhebt, speichert, verarbeitet, verkauft, vermietet oder teilt keine</strong> personenbezogenen Daten oder Serverdaten auf eigenen Servern. Die App enthält insbesondere keine:</p>
+        <ul>
+          <li>Analyse-, Telemetrie- oder Nutzungs-Tracking-SDKs.</li>
+          <li>Werbe- oder Marketing-SDKs.</li>
+          <li>Drittanbieter-SDKs für Absturzberichte.</li>
+          <li>Server für Push-Benachrichtigungen (kein Firebase Cloud Messaging).</li>
+          <li>Firebase- oder Gemini-SDKs.</li>
+        </ul>
+
+        <h2>3. Lokal auf Ihrem Gerät gespeicherte Daten</h2>
+        <p>Alle App-Daten werden lokal im privaten App-Speicher Ihres Android-Geräts abgelegt. Automatische Android-Sicherungen (Cloud/Gerät) sind deaktiviert (<code>android:allowBackup="false"</code>).</p>
+        <ul>
+          <li><strong>Server-Verbindungsprofile (PVE und PBS):</strong> Profilnamen, HTTPS-URLs, Benutzernamen/Realms oder Authentifizierungs-IDs, API-Token-IDs, optional gepinnte SHA-256-TLS-Zertifikatsfingerabdrücke sowie die Option „Anmeldedaten merken“ werden getrennt für PVE und PBS in <code>SharedPreferences</code> gespeichert.</li>
+          <li><strong>Zugangsdaten und geschützte Geheimnisse:</strong> Proxmox-Passwörter, API-Token-Geheimnisse und gespeicherte Terminal-/SSH-Befehle (über <code>SavedCommandStore</code>) werden verschlüsselt mit <code>flutter_secure_storage</code> im geschützten Android-Speicher abgelegt. Wenn Sie Zugangsdaten nicht speichern lassen, werden keine Geheimnisse abgelegt. Bei aktivierter biometrischer Sperre werden Geheimnisse in einen biometrisch geschützten Speicherbereich migriert.</li>
+          <li><strong>SSH-Zugangsdaten für Hardwaresensoren:</strong> Linux-SSH-Passwörter und private Schlüssel, die ausschließlich zum Auslesen von Hardwaresensoren eingegeben werden, werden von der App nicht gespeichert.</li>
+          <li><strong>App-Einstellungen und lokaler Zustand:</strong> Erscheinungsbild/Theme, Sprache, Aktualisierungsintervall, Timeout der biometrischen Sperre, Screenshot-Schutz (<code>FLAG_SECURE</code>), Schutz vor dem Löschen von Backups, Schalter für den grafischen Konsolentransport, Terminal-Schriftgröße, Benachrichtigungseinstellungen und lokale Deduplizierungs-Fingerabdrücke, geprüfte SSH-Hostschlüssel, letzter Host sowie gespeicherte Links zu öffentlichen GitHub-Issues werden in <code>SharedPreferences</code> gespeichert.</li>
+          <li><strong>Temporärer Support-Cache:</strong> Beim Öffnen des Support-Bildschirms kann die Liste öffentlicher offener GitHub-Issues bis zu 10 Minuten lokal zwischengespeichert werden, um Netzwerkanfragen zu reduzieren.</li>
+          <li><strong>Temporäre SPICE-Dateien:</strong> Der Android-Host enthält einen Handler, der bei Aufruf eine kurzlebige <code>.vv</code>-Datei im Cache ablegen und über Android <code>FileProvider</code> an einen installierten SPICE-Client übergeben kann. Im aktuellen Dart-Quellcode ist dieser Aufruf nicht verbunden.</li>
+        </ul>
+
+        <h2>4. Manuelle Sicherung und Export von Einstellungen</h2>
+        <p>DeepMox ermöglicht den manuellen Export und Import Ihrer Einstellungen über das Android Storage Access Framework (bis zu 10 MiB pro Datei). Sie wählen den Speicherort selbst; DeepMox lädt keine Sicherungen auf Server des Entwicklers hoch.</p>
+        <ul>
+          <li><strong>Verschlüsseltes Backup (empfohlen):</strong> Geschützt durch ein von Ihnen gewähltes Passwort mittels PBKDF2-HMAC-SHA256-Schlüsselableitung und authentifizierter AES-256-GCM-Verschlüsselung.</li>
+          <li><strong>Unverschlüsselter JSON-Export:</strong> Als ausdrückliche Option ebenfalls verfügbar. Da ein unverschlüsselter JSON-Export sensible Konfigurations- und Zugangsdaten im Klartext enthält, sollten Sie ihn sicher aufbewahren oder verschlüsselte Backups bevorzugen.</li>
+        </ul>
+
+        <h2>5. Android-Berechtigungen</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Berechtigung</th>
+                <th>Zweck</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td>Stellt direkte HTTPS-, WSS- und SSH-Verbindungen zu Ihren konfigurierten Proxmox-VE-/PBS-Servern her und ruft optional öffentliche Issues von GitHub ab, wenn Sie den Support-Bildschirm öffnen.</td>
+              </tr>
+              <tr>
+                <td><code>USE_BIOMETRIC</code></td>
+                <td>Optionale lokale App-Sperre und biometrisch gebundene Speicherung von Zugangsdaten über die Android-Systemabfrage (<code>local_auth</code>). Biometrische Daten werden ausschließlich vom Betriebssystem verarbeitet und von DeepMox niemals gelesen, gespeichert oder übertragen.</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Optionale lokale Benachrichtigungen (z. B. bei Änderungen an Knoten, Aufgaben, Diensten, CPU oder RAM), die direkt auf Ihrem Gerät erzeugt werden – ohne Push-Server.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>6. Direkte Netzwerkkommunikation und Drittanbieter</h2>
+        <ul>
+          <li><strong>Ihre Proxmox-VE- und PBS-Server:</strong> API-Anfragen, Telemetrie, Backups, Firewall-/Konfigurationsänderungen, grafische Konsolen und Terminalsitzungen kommunizieren direkt zwischen Ihrem Gerät und den von Ihnen konfigurierten Servern. Unverschlüsseltes HTTP ist deaktiviert (<code>cleartextTrafficPermitted="false"</code>). Die TLS-Zertifikatsprüfung bleibt aktiv; nicht vertrauenswürdige Zertifikate können nur nach ausdrücklicher Bestätigung und SHA-256-Fingerabdruck-Pinning (Abgleich von Host/Port, X.509 <code>subjectAltName</code> und Gültigkeitszeitraum) akzeptiert werden.</li>
+          <li><strong>Lokale grafische Konsole (noVNC):</strong> Die grafische Konsole nutzt lokal gebündelte noVNC-1.7.0-Dateien in einer Zero-Network-WebView (<code>connect-src 'none'</code>). HTML, JavaScript und CSS der Anwendung werden niemals von einem Proxmox-Host oder einem externen CDN geladen.</li>
+          <li><strong>Direkte SSH-Sitzungen:</strong> SSH-Verbindungen erfolgen direkt zum Zielhost über <code>dartssh2</code> mit Überprüfung des SSH-Hostschlüssels.</li>
+          <li><strong>GitHub (Support-Bildschirm und externe Links):</strong> Nur beim Öffnen des Support-Bildschirms führt DeepMox nicht authentifizierte Leseanfragen an <code>https://api.github.com/repos/mojrs10/DeepMox-Support</code> durch, um öffentliche Issues und Kommentare anzuzeigen. Links zu Meldeformularen, Dokumentation und Open-Source-Lizenzen öffnen sich über <code>url_launcher</code> in Ihrem externen Browser. Für die Nutzung von GitHub gilt die Datenschutzerklärung von GitHub.</li>
+        </ul>
+        <p><strong>Hinweis zum öffentlichen Support:</strong> GitHub-Issues, Kommentare und Anhänge in <code>DeepMox-Support</code> sind öffentlich einsehbar. Teilen Sie dort niemals Passwörter, Proxmox-API-Tokens, Cookies, Sitzungs-IDs, private Schlüssel, IP-Adressen, interne Hostnamen oder ungeschwärzte Terminalausgaben.</p>
+
+        <h2>7. Speicherdauer und Löschung</h2>
+        <p>Da DeepMox keine personenbezogenen Daten an Server des Entwicklers überträgt, behalten Sie die volle Kontrolle über alle Daten auf Ihrem Gerät:</p>
+        <ul>
+          <li>Löschen Sie einzelne PVE-/PBS-Profile, gespeicherte Befehle oder gespeicherte Support-Issue-Links direkt in der App.</li>
+          <li>Löschen Sie alle App-Daten in den Android-Einstellungen (<strong>Apps → DeepMox → Speicher → Speicherinhalt löschen</strong>) oder deinstallieren Sie DeepMox, um sämtliche lokal gespeicherten Daten dauerhaft zu entfernen.</li>
+          <li>Manuell erstellte Sicherungsdateien müssen Sie an dem von Ihnen gewählten Speicherort selbst löschen.</li>
+        </ul>
+
+        <h2>8. Sicherheit</h2>
+        <p>DeepMox verwendet eine reine HTTPS-Netzwerkkonfiguration, getrennte Authentifizierungs- und Speicherbereiche für PVE und PBS, verschlüsselten Android-Speicher für Geheimnisse, eine optionale biometrische Sperre, optionalen Screenshot-Schutz (<code>FLAG_SECURE</code>) sowie eine strenge TLS-/SSH-Prüfung. Dennoch kann keine Software absolute Sicherheit garantieren, insbesondere auf kompromittierten oder gerooteten Geräten oder bei unverschlüsselt exportierten Dateien.</p>
+
+        <h2>9. Datenschutz für Kinder</h2>
+        <p>DeepMox ist ein technisches Administrationswerkzeug für IT-Fachkräfte und Systemadministratoren. Die App richtet sich nicht an Kinder unter 13 Jahren; der Entwickler erhebt wissentlich keine personenbezogenen Daten von Kindern.</p>
+
+        <h2>10. Änderungen dieser Datenschutzerklärung</h2>
+        <p>Sollte sich die Datenverarbeitung in einer zukünftigen Version von DeepMox ändern, wird diese Datenschutzerklärung im Haupt-Repository aktualisiert und mit neuem Aktualisierungsdatum über GitHub Pages im öffentlichen Support-Repository veröffentlicht.</p>
+
+        <h2>11. Kontakt und Support</h2>
+        <ul>
+          <li><strong>Öffentlicher Support und Fragen:</strong> <a href="https://github.com/mojrs10/DeepMox-Support/issues" rel="noopener noreferrer">github.com/mojrs10/DeepMox-Support/issues</a></li>
+          <li><strong>Sicherheitslücken (vertrauliche Meldung):</strong> Siehe <a href="https://github.com/mojrs10/DeepMox-Support/blob/main/SECURITY.md" rel="noopener noreferrer">SECURITY.md</a> — Sicherheitslücken bitte niemals öffentlich melden.</li>
+        </ul>
+      </article>
+    </main>
+
+    <footer>
+      <span id="footer-note">DeepMox · Unofficial Proxmox VE &amp; PBS Android Client · </span>
+      <a href="https://github.com/mojrs10/DeepMox-Support" rel="noopener noreferrer">DeepMox-Support</a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+
+      var SUPPORTED = ['en', 'hr', 'de'];
+      var STORAGE_KEY = 'deepmox_privacy_lang';
+
+      var UI = {
+        en: {
+          title: 'DeepMox — Privacy Policy',
+          sub: 'Privacy Policy · com.deepmox.mobile',
+          langLabel: 'Language:',
+          auto: 'Auto',
+          footer: 'DeepMox · Unofficial Proxmox VE & PBS Android Client · '
+        },
+        hr: {
+          title: 'DeepMox — Pravila privatnosti',
+          sub: 'Pravila privatnosti · com.deepmox.mobile',
+          langLabel: 'Jezik:',
+          auto: 'Auto',
+          footer: 'DeepMox · Neslužbeni Android klijent za Proxmox VE i PBS · '
+        },
+        de: {
+          title: 'DeepMox — Datenschutzerklärung',
+          sub: 'Datenschutzerklärung · com.deepmox.mobile',
+          langLabel: 'Sprache:',
+          auto: 'Auto',
+          footer: 'DeepMox · Inoffizieller Android-Client für Proxmox VE & PBS · '
+        }
+      };
+
+      function normalizeLang(tag) {
+        if (!tag || typeof tag !== 'string') return null;
+        var base = tag.toLowerCase().split(/[-_]/)[0];
+        return SUPPORTED.indexOf(base) !== -1 ? base : null;
+      }
+
+      function detectDeviceLang() {
+        var candidates = Array.isArray(navigator.languages) && navigator.languages.length
+          ? navigator.languages
+          : [navigator.language || navigator.userLanguage || 'en'];
+        for (var i = 0; i < candidates.length; i++) {
+          var match = normalizeLang(candidates[i]);
+          if (match) return match;
+        }
+        return 'en';
+      }
+
+      function readSavedMode() {
+        try {
+          var saved = localStorage.getItem(STORAGE_KEY);
+          if (saved === 'auto' || SUPPORTED.indexOf(saved) !== -1) return saved;
+        } catch (_) {}
+        return 'auto';
+      }
+
+      function saveMode(mode) {
+        try {
+          if (mode === 'auto') {
+            localStorage.removeItem(STORAGE_KEY);
+          } else {
+            localStorage.setItem(STORAGE_KEY, mode);
+          }
+        } catch (_) {}
+      }
+
+      function readQueryLang() {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var raw = params.get('lang');
+          if (raw === 'auto') return 'auto';
+          return normalizeLang(raw);
+        } catch (_) {
+          return null;
+        }
+      }
+
+      function apply(mode) {
+        var resolved = mode === 'auto' ? detectDeviceLang() : mode;
+        if (SUPPORTED.indexOf(resolved) === -1) resolved = 'en';
+
+        document.documentElement.lang = resolved;
+        var strings = UI[resolved];
+        document.title = strings.title;
+
+        var subEl = document.getElementById('brand-sub');
+        var labelEl = document.getElementById('lang-label');
+        var footerEl = document.getElementById('footer-note');
+        if (subEl) subEl.textContent = strings.sub;
+        if (labelEl) labelEl.textContent = strings.langLabel;
+        if (footerEl) footerEl.textContent = strings.footer;
+
+        SUPPORTED.forEach(function (code) {
+          var article = document.getElementById('policy-' + code);
+          if (article) article.hidden = code !== resolved;
+        });
+
+        var buttons = document.querySelectorAll('.lang-btn');
+        buttons.forEach(function (btn) {
+          var bLang = btn.getAttribute('data-lang');
+          var active = bLang === mode;
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          if (bLang === 'auto') {
+            btn.textContent = strings.auto + ' (' + resolved.toUpperCase() + ')';
+          }
+        });
+      }
+
+      var initialMode = readQueryLang() || readSavedMode();
+      apply(initialMode);
+
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var chosen = btn.getAttribute('data-lang') || 'auto';
+          saveMode(chosen);
+          apply(chosen);
+        });
+      });
+
+      window.addEventListener('languagechange', function () {
+        if (readSavedMode() === 'auto' && !readQueryLang()) {
+          apply('auto');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
